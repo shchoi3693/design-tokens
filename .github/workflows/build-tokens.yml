@@ -33,5 +33,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add dist/tokens.css
-          git diff --cached --quiet || git commit -m "chore: rebuild tokens.css"
+          git diff --cached --quiet || git commit -m "tokens.css 로 변환"
           git push
