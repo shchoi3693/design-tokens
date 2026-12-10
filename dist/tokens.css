@@ -4,15 +4,11 @@
 
 @theme {
   --text-color-white: #ffffff;
-  --text-color-neutral-sub: #454545;
-  --text-color-neutral: #161819;
-  --text-color-neutral-muted: #6b6b6b;
   --text-color-neutral-subtle: #4c4c4c;
+  --text-color-neutral: #161819;
   --text-color-neutral-subtler: #828282;
-  --text-color-brand-deep: #0096b8;
-  --text-color-brand: #8ad4e3;
-  --text-color-brand-muted: #bbedf8;
   --text-color-brand-strong: #0096b8;
+  --text-color-brand: #8ad4e3;
   --text-color-brand-subtle: #bbedf8;
   --text-color-danger: #bf393e;
   --text-color-success: #328360;
@@ -21,22 +17,16 @@
   --background-color-warning: #fdf0d6;
   --background-color-success: #d3f3d3;
   --background-color-neutral: #ededed;
-  --background-color-neutral-muted: #f6f8f8;
-  --background-color-neutral-deep: #b7b7b7;
   --background-color-neutral-subtle: #f6f8f8;
   --background-color-neutral-strong: #b7b7b7;
   --background-color-danger: #f6e4e1;
   --background-color-info: #dcebf6;
-  --background-color-brand-muted: #f2f9fa;
-  --background-color-brand: #c7ecf2;
   --background-color-brand-subtle: #f2f9fa;
-  --border-color-neutral-deep: #b4b4b4;
-  --border-color-neutral: #cdcdcd;
-  --border-color-neutral-muted: #ebebeb;
+  --background-color-brand: #c7ecf2;
   --border-color-neutral-strong: #b4b4b4;
+  --border-color-neutral: #cdcdcd;
   --border-color-neutral-subtle: #ebebeb;
   --border-color-brand: #8ddbed;
-  --border-color-brand-muted: #d5dddf;
   --border-color-brand-subtle: #d5dddf;
   --border-color-danger: #d85967;
   --border-color-warning: #e18621;
