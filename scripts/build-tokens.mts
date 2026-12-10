@@ -7,13 +7,23 @@ register(StyleDictionary, { excludeParentKeys: true });
 
 const tokenType = (token: TransformedToken) => token.$type ?? token.type;
 
+const COLOR_NAMESPACE: Record<string, string> = {
+  foreground: 'text-color',
+  background: 'background-color',
+  stroke: 'border-color',
+};
+
 // color 토큰은 --color-* 로, 나머지는 경로 그대로 (--spacing-1, --text-xs)
 StyleDictionary.registerTransform({
   name: 'kcc/name',
   type: 'name',
   transform: token => {
-    const name = token.path.join('-');
-    return tokenType(token) === 'color' ? `color-${name}` : name;
+    if (tokenType(token) !== 'color') return token.path.join('-');
+
+    const [group, ...rest] = token.path;
+    const tail = rest.filter(segment => segment !== 'default');
+    const namespace = COLOR_NAMESPACE[group] ?? `color-${group}`;
+    return [namespace, ...tail].join('-');
   },
 });
 
@@ -22,7 +32,7 @@ StyleDictionary.registerTransform({
   name: 'kcc/number-px',
   type: 'value',
   filter: token => tokenType(token) === 'number',
-  transform: token => `${token.$value ?? token.value}px`,
+  transform: token => `${Number(token.$value ?? token.value) / 16}rem`,
 });
 
 const sd = new StyleDictionary({
