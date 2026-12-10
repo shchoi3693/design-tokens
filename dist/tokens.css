@@ -1,0 +1,46 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --color-foreground-white: #ffffff;
+  --color-foreground-neutral-sub: #454545;
+  --color-foreground-neutral-default: #131617;
+  --color-foreground-neutral-muted: #6b6b6b;
+  --color-foreground-brand-deep: #0096b8;
+  --color-foreground-brand-default: #9beafa;
+  --color-foreground-danger: #d85967;
+  --color-foreground-success: #437d64;
+  --color-foreground-warning: #ce8f53;
+  --color-foreground-info: #2287bd;
+  --color-background-warning: #fdf0d6;
+  --color-background-success: #d3f3d3;
+  --color-background-neutral-default: #ededed;
+  --color-background-neutral-muted: #f6f8f8;
+  --color-background-neutral-deep: #b7b7b7;
+  --color-background-danger: #f6e4e1;
+  --color-background-info: #dcebf6;
+  --color-background-brand-muted: #f2f9fa;
+  --color-stroke-neutral-deep: #b4b4b4;
+  --color-stroke-neutral-default: #cdcdcd;
+  --color-stroke-neutral-muted: #ebebeb;
+  --color-stroke-brand-default: #7ccee0;
+  --color-stroke-brand-muted: #d5dddf;
+  --color-stroke-danger: #d85967;
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-7: 28px;
+  --spacing-8: 32px;
+  --spacing-9: 36px;
+  --spacing-10: 40px;
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-md: 16px;
+  --text-lg: 18px;
+  --text-xl: 24px;
+  --text-xxl: 32px;
+}

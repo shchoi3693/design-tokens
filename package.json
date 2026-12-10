@@ -1,0 +1,25 @@
+{
+  "name": "design-tokens",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "node scripts/build-tokens.mts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shchoi3693/design-system.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shchoi3693/design-system/issues"
+  },
+  "homepage": "https://github.com/shchoi3693/design-system#readme",
+  "devDependencies": {
+    "@tokens-studio/sd-transforms": "^2.0.3",
+    "style-dictionary": "^5.8.0"
+  }
+}
